@@ -99,10 +99,7 @@ The Grad-CAM view highlights the image regions that influenced the model's predi
 
 The clinical report summarizes the analysis in a readable format, and the interface works on mobile devices.
 
-<p align="center">
-  <img src="docs/mobile-view.png" width="35%" alt="LungVision AI clinical report on mobile" />
-</p>
-
+![LungVision AI clinical report on mobile](docs/mobile-view.png)
 ---
 
 ## Project Overview
